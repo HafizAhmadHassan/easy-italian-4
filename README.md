@@ -1,6 +1,8 @@
 # easy-italian-4
 episode 15
 
+this is new episode of italian language learning youtube subtitles I want following: - Section 1: Create well format english translation alongside (do not miss anything) - Section 2: list down keywords - section 3: Cocepts Explained - Section 4: Make a Quizz
+
 
 Here’s your structured lesson breakdown 👇
 
